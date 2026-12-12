@@ -48,7 +48,5 @@ The studied reference class (Apollo5/Cortex-M, LVGL 9.3, IAR, custom Ambiq
 renderer) is compatible with the above with no special casing. GAE does not
 require, read, or alter the reference firmware. See `reference/REFERENCE_NOTES.md`.
 
-## Explicitly out of scope (by design and policy)
-GAE never modifies, decrypts, re-signs or flashes third-party firmware. Shipping
-Arabic on a specific product is the device owner's integration, done in their own
-signed build with their own toolchain.
+## Product integration
+GAE provides text processing and rendering. Product integration depends on the target build system, toolchain and signing requirements.

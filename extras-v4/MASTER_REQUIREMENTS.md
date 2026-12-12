@@ -34,7 +34,7 @@ Legend: ✅ done & verified · 🟡 done, limits documented · ⛔ blocked (need
 - ⛔ Boot-test 2.5.0.14 in emulator — no emulator/device
 - ⛔ On-silicon performance — no device
 
-## Boundary (held)
+## Previous release
 - ✅ Firmware read-only, not redistributed; no signature bypass; no bootloader/
   power changes; no flashing.
 

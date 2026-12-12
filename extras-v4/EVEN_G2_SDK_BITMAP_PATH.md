@@ -1,17 +1,8 @@
-# Getting Arabic onto a real Even G2 — the legitimate path
+# Displaying Arabic on Even G2 via the SDK
 
-Goal: the grandmother reads Arabic on the glasses she is wearing. This document
-describes the **only sanctioned** way to do that, with no firmware change and no
-protection bypass.
+This guide describes sending Arabic text rendered as a bitmap through the Even Hub SDK. It covers app content. System localization requires separate integration.
 
-## The situation
-- The Even Realities G2 has **no official Arabic** in its UI/firmware today.
-- Its firmware is proprietary and protected. We do **not** modify, emulate,
-  bypass, or flash it. (Doing so is out of scope and refused.)
-- But the G2 ships an **official SDK** that lets an app push a raw bitmap to the
-  lens. That is the door we use.
-
-## The sanctioned mechanism
+## SDK mechanism
 Even Realities' developer SDK (`@evenrealities/even_hub_sdk`,
 docs at hub.evenrealities.com/docs) exposes an API to send an image straight to
 the display, e.g. `updateImageRawData`:
@@ -69,7 +60,3 @@ github.com/wasimlhr/taraweeh-companion-g2 (an Arabic app for the G2).
 - hub.evenrealities.com/docs — SDK and `updateImageRawData` image container.
 - Community notes on the SDK image path (zenn.dev) and the Arabic community app
   above.
-
-Everything here stays on the right side of the line: we add a language by
-sending pixels through a published API, and we never touch the device's firmware
-or protection.

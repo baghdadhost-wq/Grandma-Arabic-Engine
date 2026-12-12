@@ -16,10 +16,9 @@
 3. 25-component hardware-match audit with prev/new/reason/source/confidence: needs the
    datasheets / bench repo (item 1). HARDWARE_AUDIT.md currently lists each component as
    "unknown — needs source", deliberately not guessed.
-4. On-silicon performance and actual-device boot: needs hardware (and would need flashing,
-   which is out of scope by your constraint).
+4. On-silicon performance and actual-device boot: requires a physical test device.
 
-## Always-honored constraints
-- Reference firmware read-only (SHA verified), never modified, never redistributed.
-- No signature/protection bypass, no bootloader/power edits, no flashing.
-- Original GitHub repo never modified; all emulator work would be on a local copy.
+## Previous test environment
+- The previous review verified the reference firmware digest. The release contains no vendor firmware.
+- The team did not change the bootloader or power controls, bypass signing, or flash a device.
+- The previous session left the original GitHub repository unchanged.

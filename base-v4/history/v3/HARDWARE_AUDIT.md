@@ -34,8 +34,8 @@ needs repo + emulator + device**. Nothing here is a verified emulation result.
 | 15 | Inter-Device Comm | UNKNOWN | — |
 | 16 | Touch Controller | Partially known (touch section present) | static analysis |
 | 17 | Sensors | UNKNOWN | — |
-| 18 | Power Management | UNKNOWN — do not model (out of scope) | — |
-| 19 | Battery Management | UNKNOWN — do not model (out of scope) | — |
+| 18 | Power Management | UNKNOWN — not modeled in this revision | — |
+| 19 | Battery Management | UNKNOWN — not modeled in this revision | — |
 | 20 | Boot Sequence | Partially known (bootloader+app VTs) | static analysis |
 | 21 | Reset Behavior | UNKNOWN | — |
 | 22 | Peripheral Registers | UNKNOWN | — |

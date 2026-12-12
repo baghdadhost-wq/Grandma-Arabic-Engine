@@ -23,5 +23,5 @@
 | REA used to study compatibility + differences | rea/REA_NOTES.md | LVGL/ARM compat |
 | Memory/compat measurement report | MEMORY_USAGE.md | TEST_RESULTS.md |
 | Future integration report | INTEGRATION_REQUIREMENTS.md | — |
-| Keep reference firmware read-only, no flash/bypass | reference/REFERENCE_NOTES.md | — |
+| Reference firmware study and test history | reference/REFERENCE_NOTES.md | — |
 | Reports: ARM/LVGL/MEMORY/INTEGRATION/BUILD/TEST .md | repo root | — |

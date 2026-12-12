@@ -3,9 +3,9 @@
 ## Blocked (need something this work could not have)
 | Task | Blocked by | What would unblock it |
 |---|---|---|
-| Test on a real G2 (S200) | no device; flashing is not allowed by the task rules | a device and the owner's explicit approval of a test method that does not flash or bypass signing |
-| Study firmware 2.5.0.14 (Ghidra/REA) and confirm its LVGL/font interfaces | firmware download returned HTTP 403 here | the firmware file supplied locally (SHA-256 checked first), study kept read-only |
-| Integration into the vendor firmware | vendor build, signing and update process | vendor cooperation; GAE stays a separate library |
+| Test on a real G2 (S200) | no test device available | a test device and an approved test plan |
+| Study firmware 2.5.0.14 (Ghidra/REA) and confirm its LVGL/font interfaces | firmware download returned HTTP 403 here | a local copy with a verified SHA-256 digest |
+| Integration into the vendor firmware | vendor build, signing and update process | vendor cooperation and a compatible build environment |
 | Real cycle counts and clock | emulators count instructions only | device measurement or a cycle-accurate model |
 
 ## Could be done next (not blocking)

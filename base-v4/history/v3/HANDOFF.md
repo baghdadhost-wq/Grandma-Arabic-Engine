@@ -21,9 +21,8 @@ See BUILD_INSTRUCTIONS.md. Shortest path:
   instruction-accurate only. REA/Ghidra/rizin engines were not runnable in the
   build environment (rea/ , ghidra/ notes explain the honest substitute).
 
-## Safe-scope reminder
-Original software only. The reference firmware stays external and read-only; the
-package contains no firmware binary, no protection/signature bypass, no flashing.
+## Previous release
+The team inspected the external reference without changes. This package contains no vendor firmware. No device was flashed and no signing checks were bypassed.
 
 ## Natural next steps (optional)
 - Expand BiDi to full UAX#9 if adversarial nested text is a target.

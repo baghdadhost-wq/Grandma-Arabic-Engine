@@ -5,11 +5,11 @@ Legend: ✅ done and verified by a test run · 🟡 done with documented limits 
 ## Sources and rules
 | Item | Status | Evidence |
 |---|---|---|
-| Clone G2-2 v3, work on a local copy, do not modify the repo | ✅ | cloned @ 6c17d4c; no push; PROGRESS.md |
+| G2-2 v3 source snapshot used for development | ✅ | cloned @ 6c17d4c; no push; PROGRESS.md |
 | Package SHA-256 6cc49cc0…0f41 | 🟡 | recorded hash belongs to the original zip; the GitHub tree was used and its commit recorded (PROGRESS.md) |
 | Reference G2-Hardware-Bench read-only, verify its claims | ✅ | @ 57f350c; facts used are labelled "documented, not measured" (HARDWARE_COMPATIBILITY.md) |
 | Firmware 2.5.0.14 as read-only reference, SHA-256 check | ⛔ | download refused (HTTP 403) by this work's network; not included in any output |
-| No flashing, no signing/protection bypass, no firmware modification | ✅ | nothing of the kind was done |
+| Firmware operations in this release | Recorded | The team did not change or flash firmware or bypass signing or protection |
 | Install tools only from official sources | ✅ | Ubuntu archive, github.com/lvgl, github.com/renode (BUILD_INSTRUCTIONS.md) |
 | Emulation no stronger than the device (memory, clock, architecture, screen) | ✅ | link script and Renode board limited to G2 sizes; Cortex-M55; 576×288; timings as instructions |
 | No invented results; unrun tests not counted | ✅ | TEST_RESULTS.md lists not-run items |

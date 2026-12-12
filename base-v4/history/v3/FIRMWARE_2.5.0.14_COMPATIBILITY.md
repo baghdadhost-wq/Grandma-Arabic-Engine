@@ -17,7 +17,7 @@
 - Internal equivalence of 2.5.0.14 vs the older 2.4.0.24 is **not assumed**; it
   would be compared once the bench is available.
 
-## Boundary (unchanged)
-Firmware is read-only reference. No decryption, no signature bypass, no
+## Previous analysis
+The team inspected the reference firmware without modifying it. No decryption, no signature bypass, no
 bootloader/power-circuit changes, no flashing. The firmware binary is **not**
 included in this package.

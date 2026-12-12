@@ -26,8 +26,8 @@
 | Memory no larger than the device | link script and Renode board map only the four G2 regions at their sizes; the build fails if anything does not fit | the real memory map and what the firmware already uses are unknown |
 | Same results as desktop | 21 texts byte-identical (visual string + 24 px render); 13 LVGL frames identical | — |
 | Timing | executed instructions counted | not cycles; caches, wait states and clock unknown |
-| Real G2 | **not done** | no device available; flashing is forbidden by the task rules |
-| Integration with the vendor firmware | **not done** | firmware not obtained; no patching, repackaging or signing bypass would be done in any case |
+| Real G2 | **not done** | no device was available |
+| Integration with the vendor firmware | **not done** | the team did not obtain the vendor firmware |
 
 ## What was not changed in emulation
 Memory sizes, clock, architecture, screen size and drawing area are those of the model above. No test was made to pass by

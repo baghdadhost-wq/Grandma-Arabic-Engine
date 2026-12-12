@@ -33,7 +33,7 @@ skipped. Skipped tiers are reported as SKIP, never as PASS.
 - Shaping covers lam-alef and the Allah ligature, without a full OpenType GSUB.
 - Persian digits U+06F0–06F9 are not in the bundled Arabic font subset.
 
-## Rules kept
+## Release history
 Original repositories untouched; firmware not modified, repackaged or
 included; no protection or signing bypassed; no flashing; emulated hardware no
 larger or faster than the documented G2 (see HARDWARE_COMPATIBILITY.md).
