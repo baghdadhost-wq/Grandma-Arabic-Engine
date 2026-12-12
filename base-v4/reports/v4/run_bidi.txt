@@ -1,0 +1,3 @@
+BidiTest.txt          : 770241 passed, 0 failed
+BidiCharacterTest.txt : 91707 passed, 0 failed
+UCD version 15.1.0

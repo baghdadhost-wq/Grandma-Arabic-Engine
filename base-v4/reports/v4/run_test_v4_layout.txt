@@ -1,0 +1,6 @@
+  16px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+  20px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+  24px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+  32px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+  long text zu bytes @300px: 19800 lines, widest 474
+test_v4_layout: 135 passed, 0 failed

@@ -1,0 +1,8 @@
+gae_font_ar_16: 234 glyphs, bitmap 14154 B, table 3744 B, asc 16 desc 7 mark_h 5
+gae_font_lat_16: 221 glyphs, bitmap 10517 B, table 3536 B, asc 16 desc 5 mark_h 0
+gae_font_ar_20: 234 glyphs, bitmap 20875 B, table 3744 B, asc 20 desc 8 mark_h 6
+gae_font_lat_20: 221 glyphs, bitmap 14927 B, table 3536 B, asc 19 desc 6 mark_h 0
+gae_font_ar_24: 234 glyphs, bitmap 29719 B, table 3744 B, asc 25 desc 10 mark_h 7
+gae_font_lat_24: 221 glyphs, bitmap 20849 B, table 3536 B, asc 23 desc 6 mark_h 0
+gae_font_ar_32: 234 glyphs, bitmap 52040 B, table 3744 B, asc 32 desc 14 mark_h 9
+gae_font_lat_32: 221 glyphs, bitmap 38242 B, table 3536 B, asc 32 desc 8 mark_h 0

@@ -1,0 +1,8 @@
+gae_tests            rc=0 ==8256==     in use at exit: 0 bytes in 0 blocks ==8256== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 
+gae_test_edge        rc=0 ==8261==     in use at exit: 0 bytes in 0 blocks ==8261== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 
+gae_test_realfont    rc=0 ==8266==     in use at exit: 0 bytes in 0 blocks ==8266== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 
+gae_test_ctx         rc=0 ==8271==     in use at exit: 0 bytes in 0 blocks ==8271== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 
+test_v4_core         rc=0 ==8280==     in use at exit: 0 bytes in 0 blocks ==8280== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 
+test_v4_layout       rc=0 ==8285==     in use at exit: 0 bytes in 0 blocks ==8285== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 
+test_v4_i18n         rc=0 ==8290==     in use at exit: 0 bytes in 0 blocks ==8290== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 
+test_v4_threads      rc=0 ==8295==     in use at exit: 0 bytes in 0 blocks ==8295== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0) 

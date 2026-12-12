@@ -1,0 +1,116 @@
+UpdateCTestConfiguration  from :/home/user/work/build/v4-host/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/user/work/build/v4-host/DartConfiguration.tcl
+Test project /home/user/work/build/v4-host
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+      Start  1: gae_tests
+
+1: Test command: /home/user/work/build/v4-host/gae_tests
+1: Working Directory: /home/user/work/build/v4-host
+1: Test timeout computed to be: 10000000
+1: GAE test suite v4.0.0
+1: 
+1: RESULT: 33 passed, 0 failed
+ 1/11 Test  #1: gae_tests ........................   Passed    0.00 sec
+test 2
+      Start  2: gae_test_edge
+
+2: Test command: /home/user/work/build/v4-host/gae_test_edge
+2: Working Directory: /home/user/work/build/v4-host
+2: Test timeout computed to be: 10000000
+2: EDGE: 21 passed, 0 failed
+ 2/11 Test  #2: gae_test_edge ....................   Passed    0.01 sec
+test 3
+      Start  3: gae_test_realfont
+
+3: Test command: /home/user/work/build/v4-host/gae_test_realfont
+3: Working Directory: /home/user/work/build/v4-host
+3: Test timeout computed to be: 10000000
+3: line 0: measure=62px expected(sum real adv)=62px  OK
+3: line 1: measure=145px expected(sum real adv)=145px  OK
+3: variable-width check: real=145px vs fixed(10*12)=120px  OK (variable)
+3: test_realfont: 0 failure(s)
+ 3/11 Test  #3: gae_test_realfont ................   Passed    0.00 sec
+test 4
+      Start  4: gae_test_threads
+
+4: Test command: /home/user/work/build/v4-host/gae_test_threads
+4: Working Directory: /home/user/work/build/v4-host
+4: Test timeout computed to be: 10000000
+4: THREADS: 8 x 20000 concurrent shapes, mismatches/errors=0
+ 4/11 Test  #4: gae_test_threads .................   Passed    0.10 sec
+test 5
+      Start  5: gae_test_ctx
+
+5: Test command: /home/user/work/build/v4-host/gae_test_ctx
+5: Working Directory: /home/user/work/build/v4-host
+5: Test timeout computed to be: 10000000
+5: test_ctx: 4 threads x 20000, 0 failure(s). ctx size=8176 bytes
+ 5/11 Test  #5: gae_test_ctx .....................   Passed    0.01 sec
+test 6
+      Start  6: test_v4_core
+
+6: Test command: /home/user/work/build/v4-host/test_v4_core
+6: Working Directory: /home/user/work/build/v4-host
+6: Test timeout computed to be: 10000000
+6: test_v4_core: 86 passed, 0 failed
+ 6/11 Test  #6: test_v4_core .....................   Passed    0.00 sec
+test 7
+      Start  7: test_v4_layout
+
+7: Test command: /home/user/work/build/v4-host/test_v4_layout
+7: Working Directory: /home/user/work/build/v4-host
+7: Test timeout computed to be: 10000000
+7:   16px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+7:   20px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+7:   24px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+7:   32px: glyphs 496 marks 21 outside-box 0 collisions 0 marks-off-base 0 missing-boxes 2
+7:   long text 19800 bytes @300px: 474 lines, widest 297
+7: test_v4_layout: 135 passed, 0 failed
+ 7/11 Test  #7: test_v4_layout ...................   Passed    0.02 sec
+test 8
+      Start  8: test_v4_i18n
+
+8: Test command: /home/user/work/build/v4-host/test_v4_i18n
+8: Working Directory: /home/user/work/build/v4-host
+8: Test timeout computed to be: 10000000
+8: test_v4_i18n: 46 passed, 0 failed
+ 8/11 Test  #8: test_v4_i18n .....................   Passed    0.00 sec
+test 9
+      Start  9: test_v4_threads
+
+9: Test command: /home/user/work/build/v4-host/test_v4_threads
+9: Working Directory: /home/user/work/build/v4-host
+9: Test timeout computed to be: 10000000
+9:   8 threads x 2000 iterations (text + rendering): 0 mismatches
+9: test_v4_threads: 15 passed, 0 failed
+ 9/11 Test  #9: test_v4_threads ..................   Passed    0.02 sec
+test 10
+      Start 10: uax9_bidi_conformance
+
+10: Test command: /home/user/work/build/v4-host/test_bidi_conformance "/home/user/work/ucd/BidiTest.txt" "/home/user/work/ucd/BidiCharacterTest.txt"
+10: Working Directory: /home/user/work/build/v4-host
+10: Test timeout computed to be: 10000000
+10: BidiTest.txt          : 770241 passed, 0 failed
+10: BidiCharacterTest.txt : 91707 passed, 0 failed
+10: UCD version 15.1.0
+10/11 Test #10: uax9_bidi_conformance ............   Passed    0.27 sec
+test 11
+      Start 11: uax14_uax29_break_conformance
+
+11: Test command: /home/user/work/build/v4-host/test_break_conformance "/home/user/work/ucd/auxiliary/LineBreakTest.txt" "/home/user/work/ucd/auxiliary/GraphemeBreakTest.txt" "/home/user/work/ucd/auxiliary/WordBreakTest.txt"
+11: Working Directory: /home/user/work/build/v4-host
+11: Test timeout computed to be: 10000000
+11: LineBreakTest.txt     : 10274 passed, 0 failed
+11: GraphemeBreakTest.txt : 1187 passed, 0 failed
+11: WordBreakTest.txt     : 1826 passed, 0 failed
+11/11 Test #11: uax14_uax29_break_conformance ....   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 11
+
+Total Test time (real) =   0.45 sec

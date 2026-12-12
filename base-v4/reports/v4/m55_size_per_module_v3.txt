@@ -1,0 +1,11 @@
+   text	   data	    bss	    dec	    hex	filename
+   1026	      0	      0	   1026	    402	v3_bidi.o
+    236	      0	      0	    236	     ec	v3_compat.o
+    290	      0	     20	    310	    136	v3_font.o
+    472	      4	    356	    832	    340	v3_lang.o
+    152	      0	    516	    668	    29c	v3_resource.o
+    484	      0	      0	    484	    1e4	v3_shape.o
+    836	      0	      0	    836	    344	v3_tables.o
+    628	      0	      0	    628	    274	v3_text.o
+    370	      0	      0	    370	    172	v3_utf8.o
+   4494	      4	    892	   5390	   150e	(TOTALS)

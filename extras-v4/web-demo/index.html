@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محرك الجدة العربي — عرض تفاعلي</title>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --border:#2a2f3a;
+    --text:#e8eaf0; --muted:#9aa3b2; --accent:#4cc38a; --accent2:#5aa6ff;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f5f6f8; --panel:#fff; --panel2:#f0f2f5; --border:#dde1e8;
+           --text:#1a1d24; --muted:#616b7a; --accent:#1a9d5e; --accent2:#2563eb; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+       font-family:system-ui,"Segoe UI","Noto Sans Arabic",sans-serif;line-height:1.6}
+  .wrap{max-width:900px;margin:0 auto;padding:20px 16px 60px}
+  h1{font-size:22px;margin:.2em 0}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
+  .sub b{color:var(--accent)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;
+        padding:16px;margin:14px 0}
+  textarea{width:100%;min-height:72px;background:var(--panel2);color:var(--text);
+           border:1px solid var(--border);border-radius:10px;padding:12px;font-size:20px;
+           resize:vertical;font-family:inherit}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+  select{background:var(--panel2);color:var(--text);border:1px solid var(--border);
+         border-radius:8px;padding:7px 10px;font-size:14px}
+  canvas{width:100%;height:120px;background:#0a0c10;border-radius:10px;display:block}
+  @media (prefers-color-scheme: light){ canvas{background:#0a140f} }
+  .lensnote{color:var(--muted);font-size:12px;margin-top:6px}
+  .cps{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--accent2);
+       direction:ltr;text-align:left;word-break:break-all;background:var(--panel2);
+       border:1px solid var(--border);border-radius:8px;padding:10px;margin-top:8px}
+  .stat{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:8px}
+  .stat b{color:var(--text)}
+  .chip{display:inline-block;background:var(--panel2);border:1px solid var(--border);
+        border-radius:999px;padding:4px 10px;font-size:13px;cursor:pointer;margin:3px}
+  .chip:hover{border-color:var(--accent)}
+  .foot{color:var(--muted);font-size:12px;margin-top:20px;text-align:center}
+  h3{font-size:14px;color:var(--muted);margin:0 0 8px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>محرك الجدة العربي — عرض تفاعلي</h1>
+  <div class="sub">يشتغل بمحرك <b>C حقيقي</b> مُترجَم إلى WebAssembly (مو اعتماد على دعم المتصفح للعربية).
+      المحرك يشكّل الحروف ويرتّبها، والصفحة ترسم كل حرف لحاله — نفس أسلوب الجهاز المدمج و LVGL.</div>
+
+  <div class="card">
+    <textarea id="inp" spellcheck="false">مرحبا يا جدتي، النتيجة 85% (ناجح)</textarea>
+    <div class="row">
+      <label>اتجاه النص
+        <select id="dir"><option value="2">تلقائي</option><option value="1">يمين ← يسار</option><option value="0">يسار ← يمين</option></select>
+      </label>
+      <label>الأرقام
+        <select id="dig"><option value="0">كما هي</option><option value="1">عربية-هندية ٠١٢</option><option value="2">فارسية ۰۱۲</option><option value="3">غربية 012</option></select>
+      </label>
+    </div>
+    <div class="row">
+      <span class="chip" data-t="السلام عليكم ورحمة الله">تحية</span>
+      <span class="chip" data-t="لديك 3 رسائل و 2 مكالمات">إشعار</span>
+      <span class="chip" data-t="الحرارة 24° والرطوبة 60%">طقس</span>
+      <span class="chip" data-t="Meeting الساعة 10:30 مع Ahmed">مختلط</span>
+      <span class="chip" data-t="الوصفة: ملعقة + كوب (دافئ)">أقواس</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>العرض (كما يبين على العدسة الخضراء للنظّارة)</h3>
+    <canvas id="cv"></canvas>
+    <div class="lensnote">كل حرف مرسوم على حِدة حسب عرضه — بلا إعادة تشكيل من المتصفح.</div>
+    <div class="stat">
+      <span>أحرف داخلة: <b id="sIn">0</b></span>
+      <span>أحرف ظاهرة: <b id="sOut">0</b></span>
+      <span>بايتات: <b id="sBytes">0</b></span>
+      <span>المحرك: <b id="sVer">—</b></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>الكود البصري الناتج (بترتيب الظهور، من اليسار)</h3>
+    <div id="cps" class="cps">—</div>
+  </div>
+
+  <div class="foot">Grandma Arabic Engine · WebAssembly build · كل المعالجة محليا داخل متصفحك</div>
+</div>
+
+<script>
+const WASM_B64 = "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";
+let E=null, MEM=null;
+const enc=new TextEncoder(), dec=new TextDecoder();
+const b64toBytes=b=>{const s=atob(b);const a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a;};
+
+async function boot(){
+  const {instance}=await WebAssembly.instantiate(b64toBytes(WASM_B64),{});
+  E=instance.exports; MEM=()=>new Uint8Array(E.memory.buffer);
+  const v=E.gae_version_str(); document.getElementById('sVer').textContent=
+    Math.floor(v/10000)+'.'+(Math.floor(v/100)%100)+'.'+(v%100);
+  bind(); render();
+}
+function visualBytes(s,dir,dig){
+  const inp=enc.encode(s); MEM().set(inp,E.gae_in_ptr());
+  const n=E.gae_run(inp.length,dir,dig); if(n<0)return null;
+  return {bytes:MEM().slice(E.gae_out_ptr(),E.gae_out_ptr()+n), inLen:inp.length, outBytes:n};
+}
+function visualCps(s,dir,dig){
+  const inp=enc.encode(s); MEM().set(inp,E.gae_in_ptr());
+  const n=E.gae_run_cps(inp.length,dir,dig); if(n<0)return[];
+  return Array.from(new Uint32Array(E.memory.buffer,E.gae_cps_ptr(),n));
+}
+function render(){
+  const s=document.getElementById('inp').value;
+  const dir=+document.getElementById('dir').value, dig=+document.getElementById('dig').value;
+  const vb=visualBytes(s,dir,dig); const cps=visualCps(s,dir,dig);
+  if(!vb){return;}
+  document.getElementById('sIn').textContent=[...s].length;
+  document.getElementById('sOut').textContent=cps.length;
+  document.getElementById('sBytes').textContent=vb.outBytes;
+  document.getElementById('cps').textContent=cps.map(x=>'U+'+x.toString(16).toUpperCase().padStart(4,'0')).join('  ')||'—';
+  drawGlyphs(cps);
+}
+function drawGlyphs(cps){
+  const cv=document.getElementById('cv'), dpr=window.devicePixelRatio||1;
+  const w=cv.clientWidth, h=120; cv.width=w*dpr; cv.height=h*dpr;
+  const g=cv.getContext('2d'); g.scale(dpr,dpr);
+  g.clearRect(0,0,w,h); g.fillStyle='#0a140f'; g.fillRect(0,0,w,h);
+  const fs=46; g.font=fs+'px "Noto Naskh Arabic","Amiri","Segoe UI",serif';
+  g.textBaseline='middle'; g.fillStyle='#39e07a';
+  // draw each visual code point individually, left to right, by its advance
+  let total=0; const chars=cps.map(cp=>String.fromCodePoint(cp));
+  for(const ch of chars) total+=g.measureText(ch).width;
+  let x=Math.max(14,(w-total)/2); const y=h/2;
+  for(const ch of chars){ g.fillText(ch,x,y); x+=g.measureText(ch).width; }
+}
+function bind(){
+  document.getElementById('inp').addEventListener('input',render);
+  document.getElementById('dir').addEventListener('change',render);
+  document.getElementById('dig').addEventListener('change',render);
+  document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+    document.getElementById('inp').value=c.dataset.t; render();
+  }));
+  window.addEventListener('resize',render);
+}
+boot();
+</script>
+</body>
+</html>

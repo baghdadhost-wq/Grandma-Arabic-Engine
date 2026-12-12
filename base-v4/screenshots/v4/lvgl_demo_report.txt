@@ -1,0 +1,14 @@
+LVGL 9.3.0, 576x288 L8, render mode FULL, host build (timings are host-only, not device)
+01_home.png                        render 0.35 ms, text objects 7, lines 7, lv_mem used 11632 / 45552 B (max 12808), frame crc32 97389475
+02_settings_ar.png                 render 0.20 ms, text objects 11, lines 11, lv_mem used 14152 / 45080 B (max 15224), frame crc32 916fa7a4
+03_language_picker.png             render 0.12 ms, text objects 9, lines 9, lv_mem used 13304 / 45240 B (max 15224), frame crc32 9bd99421
+04_notifications.png               render 0.25 ms, text objects 7, lines 7, lv_mem used 12416 / 45400 B (max 15224), frame crc32 e1cbe12e
+05_english_ui_arabic_content.png   render 0.29 ms, text objects 5, lines 5, lv_mem used 11376 / 45600 B (max 15224), frame crc32 7b03377b
+06_lecture.png                     render 0.38 ms, text objects 4, lines 7, lv_mem used 10920 / 45672 B (max 15224), frame crc32 a8e0e03f
+07_teleprompter_1.png              render 0.21 ms, text objects 1, lines 5, lv_mem used 9696 / 45904 B (max 15224), frame crc32 78184fa2
+07_teleprompter_2.png              render 0.20 ms, text objects 1, lines 5, lv_mem used 9696 / 45904 B (max 15224), frame crc32 a25df504
+08_date_time.png                   render 0.22 ms, text objects 7, lines 7, lv_mem used 11648 / 45544 B (max 15224), frame crc32 77db83a2
+09_long_text_1.png                 render 0.70 ms, text objects 2, lines 25, lv_mem used 10328 / 45784 B (max 15224), frame crc32 5cb8b296
+09_long_text_2.png                 render 0.74 ms, text objects 2, lines 25, lv_mem used 10328 / 45784 B (max 15224), frame crc32 a8c9df53
+09_long_text_3.png                 render 0.67 ms, text objects 2, lines 25, lv_mem used 10328 / 45784 B (max 15224), frame crc32 4ddfb3a8
+10_sentences_16px.png              render 0.42 ms, text objects 14, lines 14, lv_mem used 13528 / 45184 B (max 15224), frame crc32 0b89900f

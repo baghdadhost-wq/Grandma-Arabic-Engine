@@ -1,0 +1,7 @@
+gae_process_utf8             10392 B  gae_process_utf8(4128) > gae_shape_bidi(2600) > gae_bidi_reorder(3616) > gae_bidi_reorder_buf(48)
+gae_shape_bidi                6264 B  gae_shape_bidi(2600) > gae_bidi_reorder(3616) > gae_bidi_reorder_buf(48)
+gae_process_utf8_ctx           200 B  gae_process_utf8_ctx(40) > gae_shape_bidi_ctx(56) > gae_shape_logical(72) > gae_shape_form(16) > gae_lookup_letter(16)
+gae_shape_bidi_ctx             160 B  gae_shape_bidi_ctx(56) > gae_shape_logical(72) > gae_shape_form(16) > gae_lookup_letter(16)
+gae_wrap                        48 B  gae_wrap(48)
+arabic_wrap                   2128 B  arabic_wrap(2080) > gae_wrap(48)
+external (counted 0 B): 

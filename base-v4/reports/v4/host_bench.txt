@@ -1,0 +1,1 @@
+per-call 3.052 us  (58 cps, 100000 iters) acc=0

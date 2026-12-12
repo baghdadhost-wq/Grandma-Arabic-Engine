@@ -1,0 +1,3 @@
+tests/v4/test_v4_threads.c: rc=0 0 tsan warnings; test_v4_threads: 15 passed, 0 failed
+tests/test_threads.c: rc=0 0 tsan warnings; THREADS: 8 x 20000 concurrent shapes, mismatches/errors=0
+tests/test_ctx.c: rc=0 0 tsan warnings; test_ctx: 4 threads x 20000, 0 failure(s). ctx size=8176 bytes

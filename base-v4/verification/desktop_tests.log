@@ -1,0 +1,30 @@
+Internal ctest changing into directory: /home/user/work/final/out/host
+Test project /home/user/work/final/out/host
+      Start  1: gae_tests
+ 1/12 Test  #1: gae_tests ........................   Passed    0.00 sec
+      Start  2: gae_test_edge
+ 2/12 Test  #2: gae_test_edge ....................   Passed    0.01 sec
+      Start  3: gae_test_realfont
+ 3/12 Test  #3: gae_test_realfont ................   Passed    0.00 sec
+      Start  4: gae_test_threads
+ 4/12 Test  #4: gae_test_threads .................   Passed    0.11 sec
+      Start  5: gae_test_ctx
+ 5/12 Test  #5: gae_test_ctx .....................   Passed    0.01 sec
+      Start  6: test_v4_core
+ 6/12 Test  #6: test_v4_core .....................   Passed    0.00 sec
+      Start  7: test_v4_layout
+ 7/12 Test  #7: test_v4_layout ...................   Passed    0.02 sec
+      Start  8: test_v4_i18n
+ 8/12 Test  #8: test_v4_i18n .....................   Passed    0.00 sec
+      Start  9: test_v4_threads
+ 9/12 Test  #9: test_v4_threads ..................   Passed    0.02 sec
+      Start 10: example_integration
+10/12 Test #10: example_integration ..............   Passed    0.00 sec
+      Start 11: uax9_bidi_conformance
+11/12 Test #11: uax9_bidi_conformance ............   Passed    0.26 sec
+      Start 12: uax14_uax29_break_conformance
+12/12 Test #12: uax14_uax29_break_conformance ....   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 12
+
+Total Test time (real) =   0.44 sec

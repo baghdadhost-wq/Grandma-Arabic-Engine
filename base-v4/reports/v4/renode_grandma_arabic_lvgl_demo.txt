@@ -1,0 +1,18 @@
+LVGL 9.3.0, 576x288 L8, render mode FULL, emulated Cortex-M55 (Renode 1.17.0, G2 memory caps); times are executed instructions, NOT cycles
+01_home.png                        render 2542541 instr, text objects 7, lines 7, lv_mem used 7488 / 47200 B (max 8592), frame crc32 97389475
+02_settings_ar.png                 render 1883379 instr, text objects 11, lines 11, lv_mem used 9040 / 46964 B (max 10036), frame crc32 916fa7a4
+03_language_picker.png             render 1594427 instr, text objects 9, lines 9, lv_mem used 8520 / 47044 B (max 10036), frame crc32 9bd99421
+04_notifications.png               render 2703223 instr, text objects 7, lines 7, lv_mem used 7980 / 47124 B (max 10036), frame crc32 e1cbe12e
+05_english_ui_arabic_content.png   render 3178243 instr, text objects 5, lines 5, lv_mem used 7356 / 47224 B (max 10036), frame crc32 7b03377b
+06_lecture.png                     render 4155523 instr, text objects 4, lines 7, lv_mem used 7052 / 47260 B (max 10036), frame crc32 a8e0e03f
+07_teleprompter_1.png              render 3074228 instr, text objects 1, lines 5, lv_mem used 6312 / 47376 B (max 10036), frame crc32 78184fa2
+07_teleprompter_2.png              render 2918067 instr, text objects 1, lines 5, lv_mem used 6312 / 47376 B (max 10036), frame crc32 a25df504
+08_date_time.png                   render 2391175 instr, text objects 7, lines 7, lv_mem used 7496 / 47196 B (max 10036), frame crc32 77db83a2
+09_long_text_1.png                 render 7704910 instr, text objects 2, lines 25, lv_mem used 6692 / 47316 B (max 10036), frame crc32 5cb8b296
+09_long_text_2.png                 render 7861864 instr, text objects 2, lines 25, lv_mem used 6692 / 47316 B (max 10036), frame crc32 a8c9df53
+09_long_text_3.png                 render 7416467 instr, text objects 2, lines 25, lv_mem used 6692 / 47316 B (max 10036), frame crc32 4ddfb3a8
+10_sentences_16px.png              render 4618565 instr, text objects 14, lines 14, lv_mem used 8656 / 47016 B (max 10036), frame crc32 0b89900f
+stack high-water (whole stack) 4616 B, newlib heap 1264 B, GAE heap 0 B
+RESULT: DONE
+
+[exit000]

@@ -1,0 +1,14 @@
+RESULT: PASS
+grandma_arabic_demo: .bin images give the same output as the ELF
+test_v4_core: 86 passed, 0 failed
+test_v4_i18n: 46 passed, 0 failed
+test_v4_layout: 135 passed, 0 failed
+BidiTest.txt          : 770241 passed, 0 failed
+BidiCharacterTest.txt : 91707 passed, 0 failed
+UCD version 15.1.0
+LineBreakTest.txt     : 10274 passed, 0 failed
+GraphemeBreakTest.txt : 1187 passed, 0 failed
+WordBreakTest.txt     : 1826 passed, 0 failed
+RESULT: DONE
+grandma_arabic_lvgl_demo: .bin images give the same output as the ELF
+LVGL frames: M55 == host (13 frames)

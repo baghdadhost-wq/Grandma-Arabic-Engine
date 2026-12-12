@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Grandma Arabic Engine v4 - bitmap font generator.
+
+Rasterises a TrueType/OpenType font with FreeType (freetype-py) into a compact
+packed bitmap font for gae_bfont_t (const data, no file system needed at run
+time).  Only the code points the engine can produce are kept.
+
+  gen_font.py --ttf NotoSansArabic-Regular.ttf --px 24 --set arabic \
+              --name gae_font_ar_24 --license "OFL-1.1 ..." --out fonts/gae_font_ar_24.c
+"""
+import argparse, unicodedata, sys
+import freetype
+
+ARABIC_BASE = ([0x060C, 0x061B, 0x061F] + list(range(0x0621, 0x063B)) + list(range(0x0640, 0x0656)) +
+               list(range(0x0660, 0x066E)) + [0x0670, 0x0671, 0x067E, 0x0686, 0x0698, 0x06A4, 0x06A9,
+               0x06AF, 0x06CC, 0x06D4, 0x25CC, 0xFD3E, 0xFD3F, 0xFDF2] + list(range(0xFEF5, 0xFEFD)))
+LATIN = (list(range(0x20, 0x7F)) + list(range(0xA0, 0x100)) + list(range(0x2010, 0x2028)) +
+         [0x2030, 0x2039, 0x203A, 0x20AC, 0x2122, 0x2190, 0x2191, 0x2192, 0x2193, 0x2212, 0x25CF, 0xFFFD])
+
+def arabic_set():
+    base = set(ARABIC_BASE)
+    out = set(base)
+    for cp in list(range(0xFB50, 0xFE00)) + list(range(0xFE70, 0xFF00)):
+        d = unicodedata.decomposition(chr(cp))
+        if not d or not d.startswith('<'):
+            continue
+        tag, *rest = d.split()
+        if tag in ('<initial>', '<medial>', '<final>', '<isolated>') and len(rest) == 1 and int(rest[0], 16) in base:
+            out.add(cp)
+    return sorted(out)
+
+def is_mark(cp):
+    return unicodedata.category(chr(cp)) in ('Mn', 'Me')
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--ttf', required=True); ap.add_argument('--px', type=int, required=True)
+    ap.add_argument('--set', choices=['arabic', 'latin'], required=True)
+    ap.add_argument('--name', required=True); ap.add_argument('--out', required=True)
+    ap.add_argument('--license', required=True); ap.add_argument('--bpp', type=int, default=4, choices=[1, 4])
+    ap.add_argument('--scale', type=float, default=1.0, help='em = px*scale (visual size matching)')
+    ap.add_argument('--gamma', type=float, default=1.0, help='coverage gamma (<1 darkens thin stems at small sizes)')
+    ap.add_argument('--mark-boost', type=float, default=1.0, help='extra coverage gain for combining marks')
+    a = ap.parse_args()
+    face = freetype.Face(a.ttf)
+    em = max(1, round(a.px * a.scale))
+    face.set_pixel_sizes(0, em)
+    cps = arabic_set() if a.set == 'arabic' else LATIN
+    cmap = dict(face.get_charmap() if hasattr(face, 'get_charmap') else [])
+    glyphs, data = [], bytearray()
+    asc = desc = mark_h = 0
+    flags_rtl = 4 if a.set == 'arabic' else 0
+    load = freetype.FT_LOAD_DEFAULT | freetype.FT_LOAD_TARGET_LIGHT
+    for cp in cps:
+        gi = face.get_char_index(cp)
+        if gi == 0:
+            continue
+        face.load_glyph(gi, load)
+        slot = face.glyph
+        slot.render(freetype.FT_RENDER_MODE_NORMAL)
+        bm = slot.bitmap
+        w, h = bm.width, bm.rows
+        x, y = slot.bitmap_left, slot.bitmap_top
+        adv = (slot.advance.x + 32) >> 6
+        mark = is_mark(cp)
+        fl = flags_rtl
+        if mark:
+            fl |= 1
+            adv = 0
+            if y - h < 0 and y <= max(1, h // 3):   # ink sits (mostly) below the baseline
+                fl |= 2
+            mark_h = max(mark_h, h)
+        elif cp != 0x20 and h:
+            asc = max(asc, y); desc = max(desc, h - y)
+        # crop empty rows/columns that FreeType may leave
+        gain = a.mark_boost if mark else 1.0
+        def tone(v):
+            if not v: return 0
+            return min(255, int(round(255.0 * ((v / 255.0) ** a.gamma) * gain)))
+        rows = [[tone(bm.buffer[r * bm.pitch + c]) for c in range(w)] for r in range(h)]
+        while rows and not any(rows[0]): rows.pop(0); y -= 1
+        while rows and not any(rows[-1]): rows.pop()
+        if rows:
+            while not any(r[0] for r in rows): rows = [r[1:] for r in rows]; x += 1
+            while not any(r[-1] for r in rows): rows = [r[:-1] for r in rows]
+        h = len(rows); w = len(rows[0]) if rows else 0
+        if w > 255 or h > 255 or not (-128 <= x <= 127) or not (-128 <= y <= 127) or adv > 255:
+            sys.exit('glyph U+%04X too large for this format' % cp)
+        off = len(data)
+        for r in rows:
+            if a.bpp == 4:
+                q = [(v * 15 + 127) // 255 for v in r] + [0]
+                for c in range(0, w, 2):
+                    data.append((q[c] << 4) | q[c + 1])
+            else:
+                for c in range(0, w, 8):
+                    b = 0
+                    for k in range(8):
+                        if c + k < w and r[c + k] >= 128:
+                            b |= 0x80 >> k
+                    data.append(b)
+        glyphs.append((cp, off if h else 0, w, h, x, y, adv, fl))
+    space = next((g[6] for g in glyphs if g[0] == 0x20), max(1, a.px // 3))
+    with open(a.out, 'w') as f:
+        f.write('/* Generated by tools/gen_font.py - do not edit.\n')
+        f.write(' * Source font: %s (%s), em %d px (requested %d px x %.2f), %d bpp, gamma %.2f, mark boost %.2f.\n' %
+                (a.ttf.split('/')[-1], a.license, em, a.px, a.scale, a.bpp, a.gamma, a.mark_boost))
+        f.write(' * Glyphs: %d, bitmap bytes: %d, glyph table bytes: %d. */\n' % (len(glyphs), len(data), 16 * len(glyphs)))
+        f.write('#include "gae_bfont.h"\n\n')
+        f.write('static const uint8_t bm_%s[%d] = {\n' % (a.name, max(1, len(data))))
+        for i in range(0, len(data), 24):
+            f.write('  ' + ','.join('0x%02X' % b for b in data[i:i + 24]) + ',\n')
+        if not data: f.write('  0\n')
+        f.write('};\n\nstatic const gae_glyph_t gl_%s[%d] = {\n' % (a.name, len(glyphs)))
+        for g in glyphs:
+            f.write('  {0x%04X,%d,%d,%d,%d,%d,%d,0x%02X,{0,0}},\n' % g)
+        f.write('};\n\nconst gae_bfont_t %s = {\n' % a.name)
+        f.write('  "%s", %d, %d, %d, %d, %d, %d, %d, gl_%s, bm_%s, %d, "%s"\n};\n' %
+                (a.name, a.px, a.bpp, asc, desc, mark_h, space, len(glyphs), a.name, a.name, len(data), a.license))
+    print('%s: %d glyphs, bitmap %d B, table %d B, asc %d desc %d mark_h %d' %
+          (a.name, len(glyphs), len(data), 16 * len(glyphs), asc, desc, mark_h))
+
+if __name__ == '__main__':
+    main()

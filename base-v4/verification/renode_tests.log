@@ -1,0 +1,6 @@
+grandma_arabic_demo: exit 000 | RESULT: PASS
+test_v4_core: exit 000 | test_v4_core: 86 passed, 0 failed
+test_v4_i18n: exit 000 | test_v4_i18n: 46 passed, 0 failed
+test_v4_layout: exit 000 | test_v4_layout: 135 passed, 0 failed
+grandma_arabic_lvgl_demo: exit 000 | RESULT: DONE
+LVGL frames: Renode == host (13 frames)

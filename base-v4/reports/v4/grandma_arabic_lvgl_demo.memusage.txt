@@ -1,0 +1,5 @@
+Memory region         Used Size  Region Size  %age Used
+            ITCM:      230180 B       256 KB     87.81%
+            MRAM:      300408 B      3840 KB      7.64%
+            DTCM:      137728 B       512 KB     26.27%
+            SRAM:      331840 B         3 MB     10.55%

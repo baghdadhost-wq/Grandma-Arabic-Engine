@@ -1,0 +1,27 @@
+// Generic Cortex-M55 board with the G2 memory model from G2-Hardware-Bench
+// (ITCM 256 KB, DTCM 512 KB, SRAM 3 MB, MRAM 3.75 MB). Sizes are NOT measured on
+// a device. Only these regions exist: nothing larger than the model is mapped.
+// SysTick runs at the same rate as the instruction budget so one tick is about
+// one executed instruction (calibrated at run time; these are not cycles).
+cpu: CPU.CortexM @ sysbus
+    cpuType: "cortex-m55"
+    nvic: nvic
+    PerformanceInMips: 100
+
+nvic: IRQControllers.NVIC @ sysbus 0xe000e000
+    systickFrequency: 100000000
+    -> cpu@0
+
+itcm: Memory.MappedMemory @ sysbus 0x00000000
+    size: 0x40000
+
+dtcm: Memory.MappedMemory @ sysbus 0x20000000
+    size: 0x80000
+
+sram: Memory.MappedMemory @ sysbus 0x21000000
+    size: 0x300000
+
+mram: Memory.MappedMemory @ sysbus 0x28000000
+    size: 0x3C0000
+
+uart0: UART.CMSDK_APB_UART @ sysbus 0x49303000

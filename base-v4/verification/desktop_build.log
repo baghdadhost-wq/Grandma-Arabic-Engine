@@ -1,0 +1,90 @@
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/user/work/final/out/host
+[  1%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_utf8.c.o
+[  3%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_ucd.c.o
+[  5%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_bidi.c.o
+[  6%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_breaks.c.o
+[  8%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_engine.c.o
+[ 10%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_bfont.c.o
+[ 11%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_layout.c.o
+[ 13%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_render.c.o
+[ 15%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_i18n.c.o
+[ 16%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_legacy.c.o
+[ 18%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_lang.c.o
+[ 20%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_font.c.o
+[ 21%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_resource.c.o
+[ 23%] Building C object CMakeFiles/grandma_arabic.dir/src/gae_compat.c.o
+[ 25%] Building C object CMakeFiles/grandma_arabic.dir/lvgl/gae_lvgl.c.o
+[ 26%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_ar_16.c.o
+[ 28%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_ar_20.c.o
+[ 30%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_ar_24.c.o
+[ 31%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_ar_32.c.o
+[ 33%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_lat_16.c.o
+[ 35%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_lat_20.c.o
+[ 36%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_lat_24.c.o
+[ 38%] Building C object CMakeFiles/grandma_arabic.dir/fonts/gae_font_lat_32.c.o
+[ 40%] Linking C static library libgrandma_arabic.a
+[ 40%] Built target grandma_arabic
+[ 41%] Building C object CMakeFiles/gae_sim.dir/simulator/gae_sim.c.o
+[ 43%] Building C object CMakeFiles/gae_tests.dir/tests/test_all.c.o
+[ 45%] Building C object CMakeFiles/gae_test_edge.dir/tests/test_edge.c.o
+[ 46%] Building C object CMakeFiles/gae_test_realfont.dir/tests/test_realfont.c.o
+[ 48%] Linking C executable gae_sim
+[ 50%] Linking C executable gae_test_realfont
+[ 50%] Built target gae_sim
+[ 51%] Linking C executable gae_test_edge
+[ 53%] Linking C executable gae_tests
+[ 53%] Built target gae_test_realfont
+[ 55%] Building C object CMakeFiles/gae_smoke.dir/tests/smoke.c.o
+[ 56%] Building C object CMakeFiles/gae_test_threads.dir/tests/test_threads.c.o
+[ 56%] Built target gae_test_edge
+[ 56%] Built target gae_tests
+[ 58%] Linking C executable gae_smoke
+[ 60%] Building C object CMakeFiles/test_v4_core.dir/tests/v4/test_v4_core.c.o
+[ 61%] Building C object CMakeFiles/gae_test_ctx.dir/tests/test_ctx.c.o
+[ 63%] Linking C executable gae_test_threads
+[ 63%] Built target gae_smoke
+[ 65%] Building C object CMakeFiles/test_v4_layout.dir/tests/v4/test_v4_layout.c.o
+[ 65%] Built target gae_test_threads
+[ 66%] Linking C executable gae_test_ctx
+[ 68%] Building C object CMakeFiles/test_v4_i18n.dir/tests/v4/test_v4_i18n.c.o
+[ 68%] Built target gae_test_ctx
+[ 70%] Building C object CMakeFiles/test_v4_threads.dir/tests/v4/test_v4_threads.c.o
+[ 71%] Linking C executable test_v4_core
+[ 73%] Linking C executable test_v4_i18n
+[ 75%] Linking C executable test_v4_threads
+[ 75%] Built target test_v4_core
+[ 76%] Building C object CMakeFiles/example_integration.dir/tests/v4/example_integration.c.o
+[ 78%] Linking C executable test_v4_layout
+[ 78%] Built target test_v4_threads
+[ 78%] Built target test_v4_i18n
+[ 80%] Building C object CMakeFiles/test_bidi_conformance.dir/tests/conformance/test_bidi_conformance.c.o
+[ 81%] Building C object CMakeFiles/test_break_conformance.dir/tests/conformance/test_break_conformance.c.o
+[ 81%] Built target test_v4_layout
+[ 83%] Linking C executable example_integration
+[ 85%] Building C object CMakeFiles/gae_render_text.dir/tests/tools/render_sentences.c.o
+[ 85%] Built target example_integration
+[ 86%] Linking C executable test_break_conformance
+[ 88%] Building C object CMakeFiles/gae_bench.dir/tests/bench.c.o
+[ 90%] Linking C executable gae_render_text
+[ 90%] Built target test_break_conformance
+[ 91%] Linking C executable test_bidi_conformance
+[ 91%] Built target gae_render_text
+[ 93%] Linking C executable gae_bench
+[ 95%] Building C object CMakeFiles/gae_lvgl_demo.dir/lvgl-demo/demo_main.c.o
+[ 96%] Building C object CMakeFiles/gae_lvgl_demo.dir/lvgl-demo/demo_screens.c.o
+[ 96%] Built target test_bidi_conformance
+[ 96%] Built target gae_bench
+[ 98%] Building C object CMakeFiles/gae_lvgl_demo.dir/lvgl/gae_lvgl.c.o
+[100%] Linking C executable gae_lvgl_demo
+[100%] Built target gae_lvgl_demo

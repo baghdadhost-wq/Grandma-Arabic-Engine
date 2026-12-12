@@ -1,0 +1,3 @@
+LineBreakTest.txt     : 10274 passed, 0 failed
+GraphemeBreakTest.txt : 1187 passed, 0 failed
+WordBreakTest.txt     : 1826 passed, 0 failed

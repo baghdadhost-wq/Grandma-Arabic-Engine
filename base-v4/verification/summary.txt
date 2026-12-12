@@ -1,0 +1,14 @@
+PASS  lvgl_host
+PASS  desktop_build
+PASS  desktop_tests
+PASS  lvgl_demo
+PASS  screenshots_equal
+PASS  sanitizers_build
+PASS  sanitizers_tests
+PASS  armlinux_build
+PASS  armlinux_tests
+PASS  m55_build
+PASS  m55_qemu_tests
+PASS  renode_tests
+dist: /home/user/work/final/out/dist
+ALL TIERS PASSED

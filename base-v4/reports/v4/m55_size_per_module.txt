@@ -1,0 +1,16 @@
+   text	   data	    bss	    dec	    hex	filename
+    250	      0	      0	    250	     fa	gae_bfont.o
+   2466	      0	      0	   2466	    9a2	gae_bidi.o
+   2546	      0	      0	   2546	    9f2	gae_breaks.o
+    236	      0	      0	    236	     ec	gae_compat.o
+   1800	      0	      0	   1800	    708	gae_engine.o
+    290	      0	     20	    310	    136	gae_font.o
+   3251	      0	      0	   3251	    cb3	gae_i18n.o
+    472	      4	    356	    832	    340	gae_lang.o
+   2552	      0	      0	   2552	    9f8	gae_layout.o
+    888	      0	      0	    888	    378	gae_legacy.o
+   1208	      0	      0	   1208	    4b8	gae_render.o
+    152	      0	    516	    668	    29c	gae_resource.o
+  45031	      0	      0	  45031	   afe7	gae_ucd.o
+    710	      0	      0	    710	    2c6	gae_utf8.o
+  61852	      4	    892	  62748	   f51c	(TOTALS)

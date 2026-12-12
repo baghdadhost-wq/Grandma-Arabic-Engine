@@ -1,0 +1,10 @@
+   text	   data	    bss	    dec	    hex	filename
+  17977	      0	      0	  17977	   4639	font_gae_font_ar_16.o
+  24698	      0	      0	  24698	   607a	font_gae_font_ar_20.o
+  33542	      0	      0	  33542	   8306	font_gae_font_ar_24.o
+  55863	      0	      0	  55863	   da37	font_gae_font_ar_32.o
+  14126	      0	      0	  14126	   372e	font_gae_font_lat_16.o
+  18536	      0	      0	  18536	   4868	font_gae_font_lat_20.o
+  24458	      0	      0	  24458	   5f8a	font_gae_font_lat_24.o
+  41851	      0	      0	  41851	   a37b	font_gae_font_lat_32.o
+ 231051	      0	      0	 231051	  3868b	(TOTALS)

@@ -1,0 +1,16 @@
+bench_v3v4 lib=v4.0.0
+ 1 r=0 insn=  20054 stack+ 4728 hash=e1d137e0
+ 2 r=0 insn=  31073 stack+ 4732 hash=461b88c8
+ 3 r=0 insn=  23133 stack+ 4728 hash=6e46a12b
+ 4 r=0 insn=  26700 stack+ 4728 hash=5b4628c0
+ 5 r=0 insn=  24145 stack+ 4728 hash=d9acc62d
+ 6 r=0 insn=  17590 stack+ 4732 hash=0d2d0f11
+ 7 r=0 insn=  21642 stack+ 4728 hash=25214e4d
+ 8 r=0 insn=  25125 stack+ 4728 hash=ca2ec584
+ 9 r=0 insn=  26536 stack+ 4728 hash=0f5ee0b2
+10 r=0 insn=  29209 stack+ 4728 hash=769ff54b
+11 r=0 insn=  17836 stack+ 4732 hash=25ffad5d
+12 r=0 insn=  13532 stack+ 4728 hash=a89d6a7a
+13 r=0 insn=  21257 stack+ 4732 hash=f34f94b2
+14 r=0 insn=  34243 stack+ 4732 hash=8530eeff
+TOTAL insn=332075 max_stack_above_baseline=4732

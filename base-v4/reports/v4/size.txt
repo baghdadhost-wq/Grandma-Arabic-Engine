@@ -1,0 +1,36 @@
+   text	   data	    bss	    dec	    hex	filename
+ 187092	    480	 137720	 325292	  4f6ac	/home/user/work/build/m55/grandma_arabic_demo.elf
+ 184780	    472	 137536	 322788	  4ece4	/home/user/work/build/m55/grandma_arabic_demo_renode.elf
+ 530028	    560	 469008	 999596	  f40ac	/home/user/work/build/m55/grandma_arabic_lvgl_demo.elf
+ 527660	    552	 468824	 997036	  f36ac	/home/user/work/build/m55/grandma_arabic_lvgl_demo_renode.elf
+  27460	    112	  75776	 103348	  193b4	/home/user/work/build/m55/test_bidi_conformance.elf
+  50920	    112	 179272	 230304	  383a0	/home/user/work/build/m55/test_break_conformance.elf
+  72292	    112	  54032	 126436	  1ede4	/home/user/work/build/m55/test_v4_core.elf
+  69900	     96	  53848	 123844	  1e3c4	/home/user/work/build/m55/test_v4_core_renode.elf
+  24208	    112	  33296	  57616	   e110	/home/user/work/build/m55/test_v4_i18n.elf
+  21808	     96	  33112	  55016	   d6e8	/home/user/work/build/m55/test_v4_i18n_renode.elf
+ 302548	    112	 477440	 780100	  be744	/home/user/work/build/m55/test_v4_layout.elf
+ 300156	     96	 477256	 777508	  bdd24	/home/user/work/build/m55/test_v4_layout_renode.elf
+    710	      0	      0	    710	    2c6	gae_utf8.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  45031	      0	      0	  45031	   afe7	gae_ucd.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+   2466	      0	      0	   2466	    9a2	gae_bidi.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+   2546	      0	      0	   2546	    9f2	gae_breaks.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+   1800	      0	      0	   1800	    708	gae_engine.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+    250	      0	      0	    250	     fa	gae_bfont.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+   2552	      0	      0	   2552	    9f8	gae_layout.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+   1208	      0	      0	   1208	    4b8	gae_render.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+   3251	      0	      0	   3251	    cb3	gae_i18n.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+    888	      0	      0	    888	    378	gae_legacy.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+    472	      4	    356	    832	    340	gae_lang.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+    290	      0	     20	    310	    136	gae_font.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+    152	      0	    516	    668	    29c	gae_resource.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+    236	      0	      0	    236	     ec	gae_compat.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+     20	      0	      0	     20	     14	gae_lvgl.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  17977	      0	      0	  17977	   4639	gae_font_ar_16.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  24698	      0	      0	  24698	   607a	gae_font_ar_20.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  33542	      0	      0	  33542	   8306	gae_font_ar_24.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  55863	      0	      0	  55863	   da37	gae_font_ar_32.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  14126	      0	      0	  14126	   372e	gae_font_lat_16.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  18536	      0	      0	  18536	   4868	gae_font_lat_20.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  24458	      0	      0	  24458	   5f8a	gae_font_lat_24.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
+  41851	      0	      0	  41851	   a37b	gae_font_lat_32.c.obj (ex /home/user/work/build/m55/lib/libgrandma_arabic.a)
